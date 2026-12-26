@@ -40,7 +40,7 @@ get_objc_ctx :: proc "c" ( self: ^IOSAppDelegate_Vars ) -> runtime.Context {
 }
 
 @(objc_type=IOSAppDelegate, objc_selector="application:willFinishLaunchingWithOptions:")
-IOSAppDelegate_willFinishLaunchingWithOptions :: proc( self: ^IOSAppDelegate, _: UI.SEL, application: ^UI.Application, launchOptions: ^NS.Dictionary ) -> bool {
+IOSAppDelegate_willFinishLaunchingWithOptions :: proc( self: ^IOSAppDelegate, application: ^UI.Application, launchOptions: ^NS.Dictionary ) -> bool {
     self.ctx = runtime.default_context()
     context = self.ctx
     fmt.printfln("IOSAppDelegate_window")
