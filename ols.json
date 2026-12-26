@@ -2,10 +2,6 @@
     "$schema": "https://raw.githubusercontent.com/DanielGavin/ols/master/misc/ols.schema.json",
     "collections": [
         {
-            "name": "core",
-            "path": "/Users/harito/projects/oss/Odin/core"
-        },
-        {
             "name": "samples",
             "path": "samples"
         },
